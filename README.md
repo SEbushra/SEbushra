@@ -15,11 +15,11 @@
 
 ## 🌸 About
 
-Third-year **Software Engineering** student at **Jordan University of Science and Technology (JUST)** and a competitive programmer on **Codeforces** for the past two years. I care deeply about writing clean, maintainable code built on strong foundations—from **OOP**, **SOLID principles**, and **Design Patterns** to algorithmic efficiency and first-principles problem solving.
+Third-year **Software Engineering** student at **Jordan University of Science and Technology (JUST)** and a competitive programmer on **Codeforces** for the past two years. I build **Backend** projects and care deeply about writing clean, maintainable code built on strong foundations—from **OOP**, **SOLID principles**, and **Design Patterns** to algorithmic efficiency and first-principles problem solving.
 
 | 🎯 Focus | 🏗️ Approach | 🌸 Currently Exploring |
 | :--- | :--- | :--- |
-| Problem Solving, OOP & Software Architecture | Clean code, SOLID principles, Design Patterns | System design, building scalable Java applications |
+| Backend Development, Problem Solving & OOP | Clean code, SOLID principles, Design Patterns | System design, scalable backend architecture |
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2b1224,50:ff8fb1,100:2b1224&height=2&section=header" width="100%" />
@@ -35,6 +35,7 @@ Third-year **Software Engineering** student at **Jordan University of Science an
 ![MySQL](https://img.shields.io/badge/MYSQL-2b1224?style=for-the-badge&logo=mysql&logoColor=ff8fb1)
 
 #### 🏛️ Software Engineering & Architecture
+![Backend Development](https://img.shields.io/badge/BACKEND%20DEVELOPMENT-2b1224?style=for-the-badge&logo=server&logoColor=ff8fb1)
 ![OOP](https://img.shields.io/badge/OOP-2b1224?style=for-the-badge&logo=codeblocks&logoColor=ff8fb1)
 ![SOLID Principles](https://img.shields.io/badge/SOLID%20PRINCIPLES-2b1224?style=for-the-badge&logo=architecture&logoColor=ff8fb1)
 ![Design Patterns](https://img.shields.io/badge/DESIGN%20PATTERNS-2b1224?style=for-the-badge&logo=databricks&logoColor=ff8fb1)

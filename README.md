@@ -31,6 +31,9 @@ Third-year **Software Engineering** student at **Jordan University of Science an
 ![Java](https://img.shields.io/badge/JAVA-2b1224?style=for-the-badge&logo=openjdk&logoColor=ff8fb1)
 ![C++](https://img.shields.io/badge/C++-2b1224?style=for-the-badge&logo=cplusplus&logoColor=ff8fb1)
 
+#### 🗄️ Databases
+![MySQL](https://img.shields.io/badge/MYSQL-2b1224?style=for-the-badge&logo=mysql&logoColor=ff8fb1)
+
 #### 🏛️ Software Engineering & Architecture
 ![OOP](https://img.shields.io/badge/OOP-2b1224?style=for-the-badge&logo=codeblocks&logoColor=ff8fb1)
 ![SOLID Principles](https://img.shields.io/badge/SOLID%20PRINCIPLES-2b1224?style=for-the-badge&logo=architecture&logoColor=ff8fb1)
